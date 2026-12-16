@@ -1,19 +1,19 @@
 {
-  "version": "1.19.0",
+  "version": "1.19.1",
   "notes": "See the release page for details.",
-  "pub_date": "2026-12-15T20:50:17Z",
+  "pub_date": "2026-12-16T11:25:26Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/gredevelopment/arca-updates/releases/download/v1.19.0/Arca_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcmRuR3pPL0c3SFBOR0Nnc0tNdklva1h2VWovQVZsM3lxUzFaSlFKMkxLbis3TjB5NDZGemd1SEhHSThsTlhRbkRXbTdaSnZvYVluczdRTnlvaGVIbTRPeTNsem1ZUWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY3NTA2CWZpbGU6QXJjYS5hcHAudGFyLmd6CXZlcnNpb246MS4xOS4wCkZTSGlwRm1BQkpjOEU0M29OSjF2cmRiVGk2ZC9wdlYwMXRUVklWOTBweHZyR2dwUmI2K1dWeXdxTnF6OVBKZTdwaDFIMjRpTU9SMjlhM3dsZHc4YUNBPT0K"
+      "url": "https://github.com/gredevelopment/arca-updates/releases/download/v1.19.1/Arca_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcmRuR3pPL0c3SFA1Nm9oNkVpWENQMkJubHlqYjUvWmpLZHZCN1RBaW1HTmtLenRXalI3ZmkraGRwTjhudloxZVdGQjA3U01BN29GVWJOWTZXeVYzKytWeEdLRXh3dmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwNzczCWZpbGU6QXJjYS5hcHAudGFyLmd6CXZlcnNpb246MS4xOS4xCkZacnVEdnZNL0k5NW1rYmkwRDdpblljY1E3MTFTZldWZHlNVllJWXo0cVFXaTEzMjdHQityR1JnVU9POWNyQmY1UnI5SHI0SnpzbVora0c0bGFvc0NBPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/gredevelopment/arca-updates/releases/download/v1.19.0/Arca_x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcmRuR3pPL0c3SEV5M3pEc0cvRWIyQXlkYW0rcjk2azJtbEhvem9QNzdqNmJmVEJhMEVraUlVclUycGRieUt2cjk4eFVvU1p5cTNBcEtSUVVpM1IzeURteW43dEgrREFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY3Nzg3CWZpbGU6QXJjYS5hcHAudGFyLmd6CXZlcnNpb246MS4xOS4wCkMxL1d6Vm5xQUZUYWJvNU5vUzF4WjdjMXdmN0JnNGtlZlB6MmpaWGtvNFFwcE41NVN0ZHhpckZVS0hzLzA1NUNBcVNiMmZ1cDkwa3BlOEZDRzUyZ0JBPT0K"
+      "url": "https://github.com/gredevelopment/arca-updates/releases/download/v1.19.1/Arca_x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcmRuR3pPL0c3SE9EOCtsNmlUYURPbWtXb3JrYVMwSFFaRzhyWjZ1djhaSEt0aStINDFpRnNOT3JlU0Z4RFNBMU44RUdQRkhpR1A4UHZiS21OZWlKUUdYUXV2MnMxU2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwNDYzCWZpbGU6QXJjYS5hcHAudGFyLmd6CXZlcnNpb246MS4xOS4xCnRSVTJZOFhoc09kWXc5YzliV1FUUWxNclgxamJWdE8zK2xweVUvTmMvUTAza2pBWHNtaE9ZQmVPZ210dUxBQjFtLzlKcjhHcXdKNFRJUXNuNmxpR0NnPT0K"
     },
     "windows-x86_64": {
-      "url": "https://github.com/gredevelopment/arca-updates/releases/download/v1.19.0/Arca_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcmRuR3pPL0c3SEZuVkhSRU9YOGJpd1YxMDNKdkEwb25ub0d6aTQ3bGJHVmZBSURUVDg3YXJqd0xpRVkwL04xNGMraDJkaFplZGdBNXZEdWZNTWlTeTBHQy9xVmdzd3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU4OTkxCWZpbGU6QXJjYV8xLjE5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMTkuMAp5RzJFalQ4UDBmOTc0aUpCb3QyMVFhL3h6cU9SOXNLSXdXMXhpc1VKQWhMY01BbklwTEZVZ1Y5c281M3l1ZHB3RlBjc0MwTnZ1cWdUMGsvSk1ERzZBZz09Cg=="
+      "url": "https://github.com/gredevelopment/arca-updates/releases/download/v1.19.1/Arca_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcmRuR3pPL0c3SEVjODBpM1Z5R0NpeGhWY0hPMERxMmtZTnQrQnJFaDR2OGpleXJDRHhPSFRnN0Z5OW5RcUpKakdpNGZFeGhJTmtiTVVmd2RCUDBVOXZoeldYUjJKMVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDIwMjUzCWZpbGU6QXJjYV8xLjE5LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMTkuMQptWHF4aC9WU0tDY1dzNXBXZ3NNaTdpVTg4ZjBwU2laR2hBN0xzNW83Kzhrb0xydzAxeG9MQmlKci9IVERLZC9yLzhSV3ppZjV1RVJtYXNCTitEY3lCZz09Cg=="
     }
   }
 }
